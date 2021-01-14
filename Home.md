@@ -83,7 +83,7 @@
     - **Dijkstra shortest path**.
     - **Strongly connected components (SCCs)**.
     - **Strongly connected component (single SCC)** - compared only between this python implementation to our last Java implementation.
-  - The comparisons made by using predefined graphs that are loaded from JSON files. This files can be found inside the /ex3/Graphs_no_pos/ folder:
+  - The comparisons performed on a predefined graphs that are loaded from JSON files. This files can be found inside the /ex3/Graphs_no_pos/ folder:
     - **G_10_80_0.json** - 10 nodes and 80 edges.
     - **G_100_800_0.json** - 100 nodes and 800 edges.
     - **G_1000_8000_0.json** - 1000 nodes and 8000 edges.
@@ -129,7 +129,7 @@
 g = GraphAlgo(some_graph)
 g.plot_graph
 ```
-### Below you'll see example of different graphs plots:
+### Below you'll see different graph plots using `plot_graph()` function:
 ![](https://github.com/yevgenyl/ex3/blob/master/res/1.png?raw=true)
 ![](https://github.com/yevgenyl/ex3/blob/master/res/2.png?raw=true)
 ![](https://github.com/yevgenyl/ex3/blob/master/res/3.png?raw=true)
