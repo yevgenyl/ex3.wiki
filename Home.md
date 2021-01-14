@@ -124,3 +124,15 @@
     g.add_node(n)
   g.add_edge(0, 1, 1) # Add an edge between node 0 to node 1 with weight of 1.
   ``` 
+# Plotting the Graph:
+```python
+g = GraphAlgo(some_graph)
+g.plot_graph
+```
+### Below you'll see example of different graphs plots:
+![](https://github.com/yevgenyl/ex3/blob/master/res/1.png?raw=true)
+![](https://github.com/yevgenyl/ex3/blob/master/res/2.png?raw=true)
+![](https://github.com/yevgenyl/ex3/blob/master/res/3.png?raw=true)
+![](https://github.com/yevgenyl/ex3/blob/master/res/4.png?raw=true)
+![](https://github.com/yevgenyl/ex3/blob/master/res/5.png?raw=true)
+![](https://github.com/yevgenyl/ex3/blob/master/res/6.png?raw=true)
