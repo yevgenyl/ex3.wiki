@@ -13,6 +13,8 @@
   - A is a set of ordered pairs of vertices, called arrows, directed edges (sometimes simply edges with the corresponding set named E instead of A), directed arcs, or directed lines "
 
 # Classes and Methods
+### General UML Diagram:
+
 ### Class Node
   - This class represents a node (single vertex) in a directed weighted graph.
 ### Class DiGraph
@@ -33,3 +35,31 @@
     - `as_dict` - Returns a deep copy of this graph as a dictionary.
     - `__eq__` - Override of the default eq from Object.
     - `__str__` - Override of the default str from Object.
+### Class GraphAlgo
+  - This class represents a set of algorithms applicable on a directed weighted graph including:
+    1) Shortest Path - Dijkstra.
+    2) Strongly connected Components (SCC) -
+        1) Tarjan's recursive algorithm
+        2) Simple iterative algorithm using BFS (searches for intersections).
+    3) Strongly connected component - using BFS.
+    4) Save to Json.
+    5) Load from Json.
+    6) Plot the graph.
+  - Class methods include:
+    - `get_graph` - Returns the directed graph on which the algorithm works on.
+    - `load_from_json` - Loads a graph from a json file.
+    - `save_to_json` - Saves the graph in JSON format to a file.
+    - `shortest_path` - Returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm.
+    - `connected_component` - Finds the Strongly Connected Component(SCC) that node id1 is a part of.
+    - `connected_components` - Finds all the Strongly Connected Component(SCC) in the graph.
+    - `scc` - Strongly connected components (SCC). This functions used both for SCCs and for a single SCC (by id).
+    - `bfs` - BFS algorithm. Helper algorithm for the SCC algorithm. Returns a list representing all visited nodes.
+    - `scc_tarjan` - Tarjan's - Strongly Connected Components (SCC) algorithm implementation. Returns a list of lists representing the strongly connected components.
+    - `dfs` - DFS algorithm implementation used by Tarjan's algorithm. Returns a list of SCCs or a single SCC if node_id is specified.
+    - `plot_graph` - Plots the graph.
+### Abstract classes (interfaces)
+  - **GraphInterface**: This abstract class represents an interface of a graph.
+  - **GraphAlgoInterface**: his abstract class represents an interface of graph algorithms.
+### Test Classes located inside the "tests" package:
+  - **TestDiGraph**: this class was used to test the DiGraph class.
+  - **TestGraphAlgo**: this class was used to test the GraphAlgo class.
