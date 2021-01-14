@@ -63,6 +63,18 @@
 ### Test Classes located inside the "tests" package:
   - **TestDiGraph**: this class was used to test the DiGraph class.
   - **TestGraphAlgo**: this class was used to test the GraphAlgo class.
+# Algorithms
+  - **Dijkstra Shortest Path Algorithm** (see: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm). 
+    - Dijkstra's algorithm (or Dijkstra's Shortest Path First algorithm, SPF algorithm) is an algorithm for finding the shortest paths between nodes in a graph, which may represent, for example, road networks.  **O(V + E l o g V)**
+  - **Trajan's SCC Recursive Algorithm** - implemented but not used because of the stack limit in Python. (see: https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm). **O(|V|+|E|)**.
+  - **DFS Recursive Algorithm** - used by Tarjan's Algorithm as a sub routine.
+  - **Find all SCCs by intersection** - Simple iterative algorithm:
+    - For all nodes in a graph which are not already a part of some SCC do:
+     - BFS traverse all out edges from some starting node.
+     - BFS traverse all in edges of some starting node.
+     - Intersect the above two lists. each intersection represents a Strongly Connected Component.
+     - Repeat for the rest of the nodes until all SCCs are found.
+  - **BFS** - iterative algorithm used by the above algorithm as a sub routine. **O(|V|+|E|)**
 # Running Time and Performance
 ## Introduction
   - As part of this project, we are asked to compare running time differences between this implementation to the well known python's open source library **NetworkX**. for more information about NetworkX.
@@ -81,8 +93,10 @@
   - All the comparisons are made on a MacBook Pro with **2.3 GHz 8-Core Intel Core i9** and **16 GB 2400 MHz DDR4 Memory**.
   - Below you'll find comparison bar charts (running times in seconds):
 # Dijkstra Shortest Path Algorithm Running Times
+### Compared with NetworkX's `single_source_dijkstra()`
 ![](https://github.com/yevgenyl/ex3/blob/master/res/dijkstra_compare.png?raw=true)
 # Strongly connected components (SCCs) Running Times
+### Compared with NetworkX's `strongly_connected_components()`
 ![](https://github.com/yevgenyl/ex3/blob/master/res/sccs_compare.png?raw=true)
 # Strongly connected component (single SCC) Running Times
 ![](https://github.com/yevgenyl/ex3/blob/master/res/scc_single_compare.png?raw=true)
