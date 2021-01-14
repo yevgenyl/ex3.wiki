@@ -100,3 +100,27 @@
 ![](https://github.com/yevgenyl/ex3/blob/master/res/sccs_compare.png?raw=true)
 # Strongly connected component (single SCC) Running Times
 ![](https://github.com/yevgenyl/ex3/blob/master/res/scc_single_compare.png?raw=true)
+# How To Use This Project
+- In order to be able to use this project, you should have the following libraries installed:
+
+  - cycler==0.10.0
+  - kiwisolver==1.3.1
+  - matplotlib==3.3.3
+  - numpy==1.19.5
+  - Pillow==8.1.0
+  - pyparsing==2.4.7
+  - python-dateutil==2.8.1
+  - six==1.15.0
+  - networkx~=2.5
+
+- Simply clone this project to you computer and then import it to your favorite IDE (PyCharm, etc..).
+
+- Then you should create a new class with `main` method or use it in any other way that you prefer.
+
+- Below is an example of creating a new directed weighted graph and adding a vertices to it:
+  ```python
+  g = DiGraph()  # Creates an empty directed graph
+  for n in range(4):  # Adding 4 nodes to the graph with ids (0 to 3)
+    g.add_node(n)
+  g.add_edge(0, 1, 1). # Add an edge between node 0 to node 1 with weight of 1.
+  ``` 
