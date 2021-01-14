@@ -77,7 +77,7 @@
   - **BFS** - iterative algorithm used by the above algorithm as a sub routine. **O(|V|+|E|)**
 # Running Time and Performance
 ## Introduction
-  - As part of this project, we are asked to compare running time differences between this implementation to the well known python's open source library **NetworkX**. for more information about NetworkX.
+  - As part of this project, we are asked to compare running time differences between this implementation to the well known python's open source library **NetworkX**. for more information about NetworkX please visit: https://github.com/networkx/networkx .
   - At the other hand we are also asked to compare running time differences between this **python** implementation to our previous **Java** implementation.
   - The algorithms which are compared include:
     - **Dijkstra shortest path**.
