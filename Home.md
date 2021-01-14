@@ -122,5 +122,5 @@
   g = DiGraph()  # Creates an empty directed graph
   for n in range(4):  # Adding 4 nodes to the graph with ids (0 to 3)
     g.add_node(n)
-  g.add_edge(0, 1, 1). # Add an edge between node 0 to node 1 with weight of 1.
+  g.add_edge(0, 1, 1) # Add an edge between node 0 to node 1 with weight of 1.
   ``` 
