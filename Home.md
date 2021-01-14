@@ -14,7 +14,7 @@
 
 # Classes and Methods
 ### General UML Diagram:
-
+![](https://github.com/yevgenyl/ex3/blob/master/res/UML.png?raw=true)
 ### Class Node
   - This class represents a node (single vertex) in a directed weighted graph.
 ### Class DiGraph
@@ -63,3 +63,26 @@
 ### Test Classes located inside the "tests" package:
   - **TestDiGraph**: this class was used to test the DiGraph class.
   - **TestGraphAlgo**: this class was used to test the GraphAlgo class.
+# Running Time and Performance
+## Introduction
+  - As part of this project, we are asked to compare running time differences between this implementation to the well known python's open source library **NetworkX**. for more information about NetworkX.
+  - At the other hand we are also asked to compare running time differences between this **python** implementation to our previous **Java** implementation.
+  - The algorithms which are compared include:
+    - **Dijkstra shortest path**.
+    - **Strongly connected components (SCCs)**.
+    - **Strongly connected component (single SCC)** - compared only between this python implementation to our last Java implementation.
+  - The comparisons made by using predefined graphs that are loaded from JSON files. This files can be found inside the /ex3/Graphs_no_pos/ folder:
+    - **G_10_80_0.json** - 10 nodes and 80 edges.
+    - **G_100_800_0.json** - 100 nodes and 800 edges.
+    - **G_1000_8000_0.json** - 1000 nodes and 8000 edges.
+    - **G_10000_80000_0.json** - 10000 nodes and 80000 edges.
+    - **G_20000_160000_0.json** - 20000 nodes and 160000 edges.
+    - **G_30000_240000_0.json** - 30000 nodes and 240000 edges.
+  - All the comparisons are made on a MacBook Pro with **2.3 GHz 8-Core Intel Core i9** and **16 GB 2400 MHz DDR4 Memory**.
+  - Below you'll find comparison bar charts (running times in seconds):
+# Dijkstra Shortest Path Algorithm Running Times
+![](https://github.com/yevgenyl/ex3/blob/master/res/dijkstra_compare.png?raw=true)
+# Strongly connected components (SCCs) Running Times
+![](https://github.com/yevgenyl/ex3/blob/master/res/sccs_compare.png?raw=true)
+# Strongly connected component (single SCC) Running Times
+![](https://github.com/yevgenyl/ex3/blob/master/res/scc_single_compare.png?raw=true)
